@@ -54,6 +54,7 @@
 | [ShipFast](https://shipfa.st/) 💰 | **变现首选**。独立开发者最快的全栈变现模板，集成支付与邮件。 |
 | [OpenSaaS](https://opensaas.sh/) | **免费开源**。基于 Wasp 框架，极大简化了全栈样板代码逻辑。 |
 | [T3 Stack](https://create.t3.gg/) | **类型安全**。Next.js + TypeScript + tRPC 的极致开发体验。 |
+| [Supastack](https://supastack.dev) | AI SaaS starter kit for Next.js / TanStack Start web, Expo iOS/Android mobile, Tauri desktop, and browser extension on one backend with auth, 8 billing providers, and AI usage budgets. |
 
 ### 🛠️ 管理后台 (Admin Panels)
 
